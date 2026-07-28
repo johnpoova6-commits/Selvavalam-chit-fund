@@ -1,0 +1,293 @@
+
+.benefit {
+  width: 100%;
+  padding: 50px 0;
+  background: #ffffff;
+}
+
+.benefit-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 24px;
+}
+
+/* ===================================
+   HEADER
+=================================== */
+
+.benefit-header {
+  margin-bottom: 70px;
+}
+
+.benefit-title {
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #171717;
+  margin-bottom: 20px;
+}
+
+.benefit-span {
+  color: #8DC63F;
+}
+
+.benefit-subtitle {
+  max-width: 640px;
+  font-size: 16px;
+  line-height: 1.8;
+  color: #5f6f81;
+}
+
+/* ===================================
+   GRID
+=================================== */
+
+.benefit-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 48px;
+}
+
+/* ===================================
+   CARD
+=================================== */
+
+.benefit-card {
+  position: relative;
+  transition: all .35s ease;
+}
+
+.benefit-card:hover {
+  transform: translateY(-8px);
+}
+
+.benefit-card:hover .benefit-iconbox {
+  transform: scale(1.08);
+  box-shadow: 0 18px 35px rgba(0, 0, 0, .08);
+}
+
+.benefit-iconbox {
+  width: 64px;
+  height: 64px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all .35s ease;
+}
+
+.benefit-cardtitle {
+  margin-top: 28px;
+  margin-bottom: 15px;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #171717;
+}
+
+.benefit-cardtext {
+  color: #4B5563;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  text-align: justify;
+
+  margin-bottom: 15px;
+}
+
+.benefit-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+  color: #171717;
+  transition: .3s;
+}
+
+.benefit-link svg {
+  transition: .3s;
+}
+
+.benefit-card:hover .benefit-link svg {
+  transform: translateX(6px);
+}
+
+.benefit-link:hover {
+  color: #0d8bff;
+}
+
+/* ===================================
+   LARGE LAPTOP
+=================================== */
+
+@media (max-width: 1199px) {
+
+  .benefit-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 50px;
+  }
+
+}
+
+/* ===================================
+   TABLET
+=================================== */
+
+@media (max-width: 991px) {
+  .benefit {
+    padding: 60px 0;
+  }
+
+  .benefit-container {
+    padding: 0 20px;
+  }
+
+  .benefit-header {
+    text-align: center;
+    margin-bottom: 55px;
+  }
+
+  .benefit-title {
+    font-size: 40px;
+  }
+
+  .benefit-subtitle {
+    max-width: 100%;
+    margin: auto;
+    font-size: 17px;
+  }
+
+  .benefit-cardtitle {
+    font-size: 24px;
+  }
+
+  .benefit-cardtext {
+    font-size: 16px;
+  }
+
+}
+
+/* ===================================
+   MOBILE
+=================================== */
+
+@media (max-width: 767px) {
+
+  .benefit {
+    padding: 60px 0;
+  }
+
+  .benefit-grid {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .benefit-header {
+    text-align: center;
+    margin-bottom: 50px;
+  }
+
+  .benefit-title {
+    font-size: 34px;
+  }
+
+  .benefit-subtitle {
+    font-size: 16px;
+  }
+
+  .benefit-card {
+    text-align: center;
+  }
+
+  .benefit-iconbox {
+    margin: auto;
+  }
+
+  .benefit-cardtitle {
+    margin-top: 22px;
+    font-size: 24px;
+  }
+
+  .benefit-cardtext {
+    margin-bottom: 15px;
+    font-size: 16px;
+  }
+
+  .benefit-link {
+    justify-content: center;
+  }
+
+}
+
+/* ===================================
+   SMALL MOBILE
+=================================== */
+
+@media (max-width: 480px) {
+
+  .benefit {
+    padding: 40px 0;
+  }
+
+  .benefit-container {
+    padding: 0 18px;
+  }
+
+  .benefit-title {
+    font-size: 30px;
+  }
+
+  .benefit-subtitle {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .benefit-iconbox {
+    width: 60px;
+    height: 60px;
+  }
+
+  .benefit-cardtitle {
+    font-size: 22px;
+  }
+
+  .benefit-cardtext {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .benefit-link {
+    font-size: 15px;
+  }
+}
+
+/* ===================================
+   EXTRA SMALL DEVICES
+=================================== */
+
+@media (max-width: 360px) {
+
+  .benefit-container {
+    padding: 0 15px;
+  }
+
+  .benefit-title {
+    font-size: 28px;
+  }
+
+  .benefit-subtitle {
+    font-size: 14px;
+  }
+
+  .benefit-cardtitle {
+    font-size: 20px;
+  }
+
+  .benefit-cardtext {
+    font-size: 14px;
+  }
+
+}

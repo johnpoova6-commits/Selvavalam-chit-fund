@@ -1,0 +1,285 @@
+.FAQSection {
+  width: 100%;
+  padding: 70px 10px;
+}
+
+.FAQContainer {
+  max-width: 1170px;
+  margin: auto;
+}
+
+.FAQHeadingWrapper {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.FAQHeading {
+  font-size: 30px;
+  font-weight: 700;
+  color: #8DC63F;
+  line-height: 1.2;
+}
+
+/* ==========================
+      MAIN WRAPPER
+========================== */
+
+.FAQWrapper {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 48px;
+  align-items: flex-start;
+}
+
+/* ==========================
+      SIDEBAR
+========================== */
+
+.FAQSidebar {
+  border-right: 1px solid #d9e4f5;
+  padding-right: 24px;
+}
+
+.FAQTab {
+  width: 100%;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  text-align: left;
+  background: transparent;
+  color: #171717;
+  padding: 18px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all .3s ease;
+  border-left: 4px solid transparent;
+  margin-bottom: 12px;
+}
+
+.FAQTab:hover {
+  background: #eaf2ff;
+  color: #8dc63f;
+}
+
+.FAQTabActive {
+  background: #eaf2ff;
+  color: #8dc63f;
+  border-left: 4px solid #8dc63f;
+}
+
+/* ==========================
+      CONTENT
+========================== */
+
+.FAQContent {
+  width: 100%;
+}
+
+.FAQContentHeader {
+  background: #eaf2ff;
+  padding: 18px 10px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+
+.FAQContentHeader h3 {
+  color: #8dc63f;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+/* ==========================
+      ACCORDION
+========================== */
+
+.FAQAccordion {
+  width: 100%;
+}
+
+.FAQAccordionItem {
+  border-bottom: 1px solid #eceff7;
+}
+
+.FAQQuestion {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  border: none;
+  cursor: pointer;
+  padding: 24px 0;
+  text-align: left;
+  transition: all .3s ease;
+  color: #4B5563;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.FAQQuestion:hover {
+  background: #fafcff;
+}
+
+.FAQQuestion span {
+  color: #171717;
+  font-size: 14px;
+  font-weight: 600;
+  padding-right: 20px;
+  line-height: 1.5;
+}
+
+.FAQIcon {
+  color: #6b6f92;
+  transition: transform .35s ease;
+  flex-shrink: 0;
+}
+
+.FAQIconRotate {
+  transform: rotate(180deg);
+}
+
+/* ==========================
+      ANSWER
+========================== */
+.FAQAnswerWrapper {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height .35s ease;
+}
+
+.FAQAnswerOpen {
+  max-height: 400px;
+}
+
+.FAQAnswer {
+  padding: 0 0 24px;
+  color: #777;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* ==========================
+      TABLET
+========================== */
+@media (max-width: 991px) {
+
+  .FAQSection {
+    padding: 60px 20px;
+  }
+
+  .FAQHeading {
+    font-size: 38px;
+  }
+
+  .FAQWrapper {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .FAQSidebar {
+    border-right: none;
+    padding-right: 0;
+    display: flex;
+
+    gap: 12px;
+    flex-direction: row;
+  }
+
+  .FAQTab {
+    width: calc(50% - 6px);
+    border-left: none;
+    border-radius: 6px;
+    margin-bottom: 0;
+    border: 1px solid #d9e4f5;
+  }
+
+  .FAQTabActive {
+    border: 1px solid #1565d8;
+  }
+
+  .FAQContentHeader h3 {
+    font-size: 28px;
+  }
+
+  .FAQQuestion span {
+    font-size: 18px;
+  }
+}
+
+/* ==========================
+      MOBILE
+========================== */
+
+@media (max-width: 767px) {
+
+  .FAQSection {
+    padding: 40px 16px;
+  }
+
+  .FAQHeadingWrapper {
+    margin-bottom: 40px;
+  }
+
+  .FAQHeading {
+    font-size: 28px;
+  }
+
+  .FAQSidebar {
+    display: flex;
+
+
+    overflow-x: auto;
+    white-space: nowrap;
+    scrollbar-width: none;
+  }
+
+  .FAQTab {
+    width: 100%;
+    font-size: 16px;
+    padding: 16px;
+  }
+
+  .FAQContentHeader {
+    padding: 16px;
+  }
+
+  .FAQContentHeader h3 {
+    font-size: 24px;
+  }
+
+  .FAQQuestion {
+    padding: 18px 0;
+    align-items: flex-start;
+  }
+
+  .FAQQuestion span {
+    font-size: 16px;
+    padding-right: 12px;
+  }
+
+  .FAQAnswer {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+}
+
+/* ==========================
+      LARGE SCREEN
+========================== */
+
+@media (min-width: 1400px) {
+
+  .FAQContainer {
+    max-width: 1160px;
+  }
+
+  .FAQHeading {
+    font-size: 52px;
+  }
+
+  .FAQContentHeader h3 {
+    font-size: 36px;
+  }
+
+}

@@ -1,0 +1,204 @@
+.Howitwork-section {
+  padding: 60px 0px;
+  background: #f8fafc;
+}
+
+.Howitwork-container {
+  max-width: 1170px;
+  margin: auto;
+}
+
+.Howitwork-title {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.Howitwork-heading {
+  font-size: 30px;
+  font-weight: 700;
+  color: #171717;
+  margin-bottom: 15px;
+}
+
+.Howitwork-highlight {
+  color: #8DC63F;
+}
+
+.Howitwork-subtitle {
+  color: #4B5563;
+  font-size: 16px;
+  font-weight: 400;
+  max-width: 650px;
+  margin: auto;
+  line-height: 1.7;
+}
+
+/* ===========================
+   CARDS
+=========================== */
+.Howitwork-steps {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 25px;
+}
+
+.Howitwork-card {
+  background: #fff;
+  border-radius: 18px;
+  padding: 35px 10px;
+  text-align: center;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, .06);
+  transition: .35s ease;
+  cursor: pointer;
+}
+
+.Howitwork-card:hover {
+  transform: translateY(-10px);
+  border-color: #2563eb;
+  box-shadow: 0 20px 35px rgba(37, 99, 235, .18);
+}
+
+/* ===========================
+   ICON
+=========================== */
+
+.Howitwork-icon {
+  width: 70px;
+  height: 70px;
+  margin: auto;
+  margin-bottom: 22px;
+  border-radius: 50%;
+  background: #8DC63F;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: .35s ease;
+}
+
+.Howitwork-card:hover .Howitwork-icon {
+  background: #8DC63F;
+  transform: scale(1.1) rotate(6deg);
+}
+
+/* ===========================
+   STEP
+=========================== */
+
+.Howitwork-step {
+  display: inline-block;
+  background: #eff6ff;
+  color: #8DC63F;
+  padding: 6px 16px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+/* ===========================
+   TITLE
+=========================== */
+
+.Howitwork-card-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #171717;
+  margin-bottom: 15px;
+  transition: .35s ease;
+}
+
+.Howitwork-card:hover .Howitwork-card-title {
+  color: #2563eb;
+}
+
+/* ===========================
+   DESCRIPTION
+=========================== */
+
+.Howitwork-card-desc {
+  color: #4B5563;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+/* Large Laptop */
+
+@media (max-width:1200px) {
+
+  .Howitwork-steps {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+}
+
+/* Laptop */
+
+@media (max-width:992px) {
+
+  .Howitwork-steps {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .Howitwork-heading {
+    font-size: 34px;
+  }
+
+}
+
+/* Tablet */
+@media (max-width:768px) {
+
+  .Howitwork-steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .Howitwork-heading {
+    font-size: 30px;
+  }
+
+  .Howitwork-card {
+    padding: 30px 22px;
+  }
+
+}
+
+/* Mobile */
+
+@media (max-width:576px) {
+  .Howitwork-section {
+    padding: 38px 15px;
+  }
+
+  .Howitwork-steps {
+    grid-template-columns: 1fr;
+  }
+
+  .Howitwork-heading {
+    font-size: 28px;
+  }
+
+  .Howitwork-subtitle {
+    font-size: 16px;
+  }
+
+  .Howitwork-card {
+    padding: 30px 20px;
+  }
+
+  .Howitwork-card-title {
+    font-size: 20px;
+  }
+
+  .Howitwork-card-desc {
+    font-size: 15px;
+  }
+
+}
+
+

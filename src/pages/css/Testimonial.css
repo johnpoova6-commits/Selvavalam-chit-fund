@@ -1,0 +1,499 @@
+.testimonial-section {
+  position: relative;
+  max-width: 1160px;
+  margin: 30px auto;
+  padding: 20px 50px ;
+  background: #FCFFFD;
+
+  border-radius: 20px;
+  overflow: visible;
+}
+
+.testimonial-mainsection {
+  background: #F9FAFB;
+  padding: 35px 50px;
+}
+
+.testimonial-subheadingspan {
+  text-align: center;
+}
+
+.testimonial-slider {
+  position: relative;
+  width: 100%;
+}
+
+.testimonial-topheading {
+  text-align: center;
+  margin-top: 10px;
+  color: #8dc63f;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.testimonial-sepspan {
+  color: #171717;
+
+}
+
+.testimonial-slide {
+  display: none;
+  animation: testimonialFade 0.7s ease;
+}
+
+.testimonial-active {
+  display: block;
+}
+
+@keyframes testimonialFade {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.testimonial-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+/* ==========================
+      LEFT CONTENT
+========================== */
+
+.testimonial-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.testimonial-quote {
+  color: #171717;
+  font-size: 34px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.3px;
+
+}
+
+.testimonial-description {
+  margin-top: 30px;
+  color: #171717;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.9;
+}
+
+.testimonial-author-wrapper {
+  margin-top: 45px;
+}
+
+.testimonial-author {
+  color: #1e2432;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.testimonial-role {
+  margin-top: 8px;
+  color: #6b7280;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+/* ==========================
+     NAVIGATION
+========================== */
+
+.testimonial-prev-btn,
+.testimonial-next-btn {
+  position: absolute;
+  top: 50%;
+  width: 80px;
+  height: 60px;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  transition: 0.35s;
+}
+
+.testimonial-prev-btn:hover,
+.testimonial-next-btn:hover {
+  background: #0a66ff;
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(10, 102, 255, 0.35);
+}
+
+/* ==========================
+     NAVIGATION
+========================== */
+
+.testimonial-prev-btn {
+  position: absolute;
+  top: 50%;
+  width: 60px;
+  height: 60px;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.35s;
+
+}
+
+.testimonial-next-btn {
+  position: absolute;
+  top: 50%;
+  width: 60px;
+  height: 60px;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.35s;
+}
+
+.testimonial-prev-btn {
+  left: -20px;
+  background: #8dc63f;
+  color: white;
+}
+
+.testimonial-next-btn {
+  right: -20px;
+  background: #8dc63f;
+  color: white;
+}
+
+.testimonial-prev-btn:hover,
+.testimonial-next-btn:hover {
+  background: #0a66ff;
+  transform: translateY(-5px);
+
+  box-shadow: 0 12px 25px rgba(10, 102, 255, 0.35);
+}
+
+/* ==========================
+      IMAGE
+========================== */
+
+.testimonial-image-wrapper {
+  position: relative;
+  height: 400px;
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+.testimonial-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.7s;
+}
+
+.testimonial-image-wrapper:hover .testimonial-image {
+  transform: scale(1.05);
+}
+
+.testimonial-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg,
+      rgba(0, 0, 0, .05),
+      rgba(0, 0, 0, .45));
+}
+
+.testimonial-watch-btn:hover {
+  transform: translateY(-50%) scale(1.05);
+}
+
+.testimonial-play-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #111;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ===================================
+   IMAGE BOTTOM CONTENT
+=================================== */
+
+.testimonial-image-info {
+  position: absolute;
+  right: 35px;
+  bottom: 35px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.testimonial-image-name {
+  margin: 0;
+  color: #ffffff;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.testimonial-divider {
+  width: 220px;
+  height: 2px;
+  margin: 16px 0;
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.testimonial-image-role {
+  margin: 0;
+  color: rgba(255, 255, 255, .85);
+  font-size: 16px;
+  font-weight: 500;
+}
+
+/* ===================================
+   PAGINATION
+=================================== */
+.testimonial-pagination {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 50px;
+}
+
+.testimonial-dot {
+  width: 8px;
+  height: 8px;
+  border: none;
+  border-radius: 999px;
+  background: #d4d4d4;
+  cursor: pointer;
+  transition: all .35s ease;
+}
+
+.testimonial-dot:hover {
+  background: #8dc63f;
+}
+
+.testimonial-dot-active {
+  width: 36px;
+  background: #8dc63f;
+}
+
+/* ===================================
+   SHADOWS
+=================================== */
+.testimonial-section {
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, .05);
+}
+
+.testimonial-image-wrapper {
+  box-shadow:
+    0 20px 50px rgba(0, 0, 0, .15);
+}
+
+/* ===================================
+   TRANSITIONS
+=================================== */
+
+.testimonial-watch-btn,
+.testimonial-prev-btn,
+.testimonial-next-btn,
+.testimonial-dot,
+.testimonial-image {
+  transition: all .35s ease;
+}
+
+/* ===================================
+   TABLET
+=================================== */
+@media (max-width:991px) {
+  .testimonial-section {
+    padding: 40px;
+  }
+
+  .testimonial-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .testimonial-content {
+    order: 1;
+  }
+
+  .testimonial-image-wrapper {
+    order: 2;
+    height: 450px;
+
+  }
+
+  .testimonial-prev-btn,
+  .testimonial-next-btn {
+    width: 50px;
+    height: 50px;
+  }
+
+  .testimonial-quote {
+    font-size: 40px;
+  }
+}
+
+/* ===================================
+   MOBILE
+=================================== */
+
+@media(max-width:768px) {
+
+  .testimonial-section {
+
+    padding: 39px;
+    margin: 40px 15px;
+
+  }
+
+  .testimonial-mainsection {
+    background: #f8fafc;
+    padding: 5px 9px;
+  }
+
+  .testimonial-quote {
+    font-size: 30px;
+
+  }
+
+  .testimonial-description {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-top: 20px;
+
+  }
+
+  .testimonial-author {
+    font-size: 20px;
+  }
+
+  .testimonial-role {
+    font-size: 15px;
+  }
+
+  .testimonial-image-wrapper {
+    height: 360px;
+  }
+
+  .testimonial-watch-btn {
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    padding: 12px 18px;
+    font-size: 15px;
+  }
+
+  .testimonial-watch-btn:hover {
+    transform: translate(-50%, -50%) scale(1.05);
+  }
+
+  .testimonial-image-name {
+    font-size: 22px;
+  }
+
+  .testimonial-divider {
+    width: 160px;
+  }
+
+  .testimonial-pagination {
+    justify-content: center;
+    margin-top: 35px;
+  }
+
+  .testimonial-prev-btn,
+  .testimonial-next-btn {
+    width: 44px;
+    height: 44px;
+  }
+
+  .testimonial-prev-btn {
+    left: 10px;
+  }
+
+  .testimonial-next-btn {
+    right: 10px;
+  }
+}
+
+/* ===================================
+   SMALL MOBILE
+=================================== */
+
+@media(max-width:480px) {
+  .testimonial-section {
+    padding: 25px;
+    text-align: center;
+  }
+
+  .testimonial-quote {
+    font-size: 22px;
+    text-align: justify;
+    line-height: 1.4;
+  }
+
+  .testimonial-description {
+    font-size: 15px;
+    text-align: justify;
+  }
+
+  .testimonial-image-wrapper {
+    height: 300px;
+  }
+
+  .testimonial-watch-btn {
+    padding: 10px 16px;
+    font-size: 14px;
+    gap: 10px;
+  }
+
+  .testimonial-play-icon {
+    width: 36px;
+    height: 36px;
+    display:none;
+  }
+
+  .testimonial-image-info {
+    right: 20px;
+    bottom: 20px;
+  }
+
+  .testimonial-image-name {
+    font-size: 18px;
+  }
+
+  .testimonial-divider {
+    width: 120px;
+  }
+}
+ 
+@media (max-width:320px){
+  .testimonial-quote {
+    font-size: 20px;
+    text-align: center;
+  }
+
+}

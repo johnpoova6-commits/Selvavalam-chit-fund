@@ -1,0 +1,506 @@
+
+.whymembertrust {
+  width: 100%;
+  padding: 70px 0;
+  background: #f8fafc;
+  overflow: hidden;
+}
+
+.whymembertrust-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+.whymembertrust-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 70px;
+}
+
+/*==============================
+LEFT
+==============================*/
+
+.whymembertrust-left {
+  width: 48%;
+}
+
+.whymembertrust-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 18px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #8dc63f;
+  background: #F8FAFF;
+  border: 1px solid #DCE7FF;
+  border-radius: 8px;
+  margin-bottom: 28px;
+
+}
+
+.whymembertrust-title {
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 1.15;
+  color: #171717;
+  margin-bottom: 28px;
+}
+
+.whymembertrust-description {
+  color: #171717;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.6;
+  text-align: justify;
+  max-width: 540px;
+  margin-bottom: 20px;
+}
+
+.whymembertrust-btn {
+  padding: 16px 16px;
+  border: none;
+  border-radius: 12px;
+  background: #8dc63f;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: .4s;
+}
+
+.whymembertrust-btn:hover {
+  transform: translateY(-4px);
+  background: #2748D9;
+  box-shadow: 0 18px 35px rgba(53, 89, 247, .30);
+}
+
+/*==============================
+RIGHT
+==============================*/
+.whymembertrust-right {
+  width: 52%;
+}
+
+.whymembertrust-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+  align-items: start;
+
+}
+
+/*==============================
+CARD
+==============================*/
+
+.whymembertrust-card {
+
+  background: #fff;
+  padding: 15px;
+  border-radius: 18px;
+  border: 1px solid #E4EAF7;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, .06);
+  transition: .4s;
+  height: 270px;
+}
+
+.whymembertrust-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 24px 50px rgba(0, 0, 0, .10);
+
+}
+
+/* stagger effect */
+.whymembertrust-card:nth-child(2) {
+  margin-top: 70px;
+}
+
+.whymembertrust-card:nth-child(3) {
+  margin-top: -40px;
+
+}
+
+/*==============================
+ICON
+==============================*/
+
+.whymembertrust-icon {
+  color: #8dc63f;
+  margin-bottom: 24px;
+  transition: .4s;
+}
+
+.whymembertrust-card:hover .whymembertrust-icon {
+  transform: scale(1.08);
+}
+
+/*==============================
+CONTENT
+==============================*/
+.whymembertrust-card-title {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #171717;
+  margin-bottom: 8px;
+}
+
+.whymembertrust-card-description {
+
+  font-size: 14px;
+  line-height: 1.5;
+  color: #5F6F81;
+  margin-bottom: 10px;
+  text-align: justify;
+}
+
+/*==============================
+LINK
+==============================*/
+
+.whymembertrust-link {
+
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  color: #8dc63f;
+  transition: .35s;
+  margin-bottom: 20px;
+}
+
+.whymembertrust-link svg {
+  transition: .35s;
+}
+
+.whymembertrust-card:hover .whymembertrust-link svg {
+  transform: translateX(8px);
+}
+
+.whymembertrust-link:hover {
+  color: #0B2A5B;
+}
+
+/*====================================
+1440px
+====================================*/
+
+@media (max-width:1440px) {
+  .whymembertrust-container {
+    max-width: 1200px;
+  }
+
+  .whymembertrust-wrapper {
+    gap: 60px;
+  }
+
+  .whymembertrust-title {
+    font-size: 54px;
+  }
+
+}
+
+/*====================================
+1200px
+====================================*/
+
+@media (max-width:1200px) {
+  .whymembertrust {
+    padding: 90px 0;
+  }
+
+  .whymembertrust-wrapper {
+    gap: 45px;
+  }
+
+  .whymembertrust-title {
+    font-size: 48px;
+  }
+
+  .whymembertrust-card {
+    padding: 20px;
+    height: 350px;
+  }
+
+  .whymembertrust-card-title {
+    font-size: 28px;
+    margin-bottom: 8px;
+  }
+
+  .whymembertrust-card-description {
+    font-size: 17px;
+    margin-bottom: 8px;
+  }
+
+  .whymembertrust-btn {
+    width: 210px;
+    height: 60px;
+  }
+
+}
+
+/*====================================
+992px
+====================================*/
+
+@media (max-width:992px) {
+
+  .whymembertrust {
+    padding: 80px 0;
+  }
+
+  .whymembertrust-wrapper {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 60px;
+  }
+
+  .whymembertrust-left,
+  .whymembertrust-right {
+    width: 100%;
+  }
+
+  .whymembertrust-description {
+    max-width: 100%;
+    margin: 0 auto 35px;
+  }
+
+  .whymembertrust-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+
+  .whymembertrust-card:nth-child(2),
+  .whymembertrust-card:nth-child(3) {
+    margin-top: 0;
+  }
+
+  .whymembertrust-card {
+    text-align: left;
+  }
+
+}
+
+/*====================================
+768px
+====================================*/
+
+@media (max-width:768px) {
+
+  .whymembertrust {
+    padding: 60px 0;
+  }
+
+  .whymembertrust-container {
+    padding: 0 18px;
+  }
+
+  .whymembertrust-title {
+    font-size: 36px;
+  }
+
+  .whymembertrust-description {
+    font-size: 14px;
+  }
+
+  .whymembertrust-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .whymembertrust-card {
+    padding: 30px;
+    text-align: left;
+    height: 270px;
+
+  }
+
+  .whymembertrust-card-title {
+    font-size: 24px;
+  }
+
+  .whymembertrust-card-description {
+    font-size: 16px;
+  }
+
+  .whymembertrust-btn {
+    width: 100%;
+    max-width: 260px;
+  }
+
+}
+
+/*====================================
+576px
+====================================*/
+
+@media (max-width:576px) {
+  .whymembertrust {
+    padding: 40px 0;
+  }
+
+  .whymembertrust-title {
+    font-size: 30px;
+    line-height: 1.2;
+  }
+
+  .whymembertrust-description {
+    font-size: 16px;
+  }
+
+  .whymembertrust-badge {
+    font-size: 13px;
+    padding: 8px 16px;
+  }
+
+  .whymembertrust-card {
+    padding: 25px;
+    text-align: center;
+    height: 280px;
+  }
+
+  .whymembertrust-icon {
+    display: flex;
+    justify-content: center;
+  }
+
+  .whymembertrust-card-title {
+    font-size: 24
+  }
+
+  .whymembertrust-card-description {
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  .whymembertrust-link {
+    justify-content: center;
+    font-size: 16px;
+  }
+
+  .whymembertrust-btn {
+    width: 100%;
+    height: 56px;
+    font-size: 16px;
+  }
+
+}
+
+/*====================================
+400px
+====================================*/
+@media (max-width:400px) {
+  .whymembertrust-title {
+    font-size: 30px;
+
+  }
+
+  .whymembertrust-description {
+    font-size: 15px;
+  }
+
+  .whymembertrust-card {
+    padding: 22px;
+    height: 270px;
+
+  }
+
+  .whymembertrust-card-title {
+
+    font-size: 22px;
+  }
+
+  .whymembertrust-card-description {
+    font-size: 14px;
+  }
+
+  .whymembertrust-btn {
+    height: 54px;
+    font-size: 15px;
+
+  }
+
+}
+
+/*====================================
+360px
+====================================*/
+
+@media (max-width:360px) {
+
+  .whymembertrust-container {
+    padding: 0 15px;
+  }
+
+  .whymembertrust-title {
+    font-size: 28px;
+  }
+
+  .whymembertrust-description {
+    font-size: 14px;
+  }
+
+  .whymembertrust-card {
+    height: 260px;
+    padding: 20px;
+  }
+
+  .whymembertrust-card-title {
+    font-size: 20px;
+  }
+
+  .whymembertrust-card-description {
+    font-size: 13px;
+  }
+
+  .whymembertrust-link {
+    font-size: 15px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+  }
+
+  .whymembertrust-btn {
+    height: 52px;
+    font-size: 15px;
+  }
+
+}
+
+/*====================================
+Animation
+====================================*/
+
+.whymembertrust-card,
+.whymembertrust-btn {
+  transition: all .4s ease;
+}
+
+.whymembertrust-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, .12);
+
+}
+
+.whymembertrust-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 40px rgba(53, 89, 247, .35);
+
+}
+
+.whymembertrust-link svg {
+
+  transition: .35s ease;
+}
+
+.whymembertrust-link:hover svg {
+
+  transform: translateX(8px);
+
+}

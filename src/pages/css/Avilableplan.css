@@ -1,0 +1,628 @@
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button {
+  border: none;
+  outline: none;
+  cursor: pointer;
+  background: none;
+}
+
+
+
+.avilableplans {
+  padding: 40px 20px;
+  background: #FAFAFA;
+  margin-top: 0px;
+}
+
+.avilableplans-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/*==============================
+ HEADER
+==============================*/
+
+.avilableplans-header {
+  text-align: center;
+  margin-bottom: 70px;
+  font-size: 30px;
+}
+
+.avilableplans-subtitle {
+  display: inline-block;
+  padding: 8px 18px;
+  border-radius: 50px;
+  background: #EAFBF1;
+  color: #8DC63F;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 18px;
+}
+
+.avilableplans-title {
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.0;
+  color: #171717;
+  margin-top: 20px;
+}
+
+.avilableplans-title span {
+  color: #8DC63F;
+}
+
+.avilableplans-description {
+  max-width: 700px;
+  margin: 20px auto;
+  line-height: 1.8;
+  color: #4B5563;
+  font-size: 16px;
+  font-weight: 400;
+  font-family: Arial, sans-serif;
+
+}
+
+/*==============================
+ GRID
+==============================*/
+
+.avilableplans-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+/*==============================
+ CARD
+==============================*/
+
+.avilableplans-card {
+  background: #fff;
+  border-radius: 24px;
+
+  border: 1px solid #E5E7EB;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, .08);
+  display: flex;
+  flex-direction: column;
+  transition: .4s;
+  position: relative;
+  overflow: hidden;
+  height: 100%;
+}
+
+.avilableplans-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, .15);
+}
+
+
+.avilableplans-badge {
+  position: absolute;
+  left: 8px;
+  top: 8px;
+  padding: 7px 16px;
+  border-radius: 50px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #fff;
+  z-index: 10;
+}
+
+/*==============================
+ IMAGE
+==============================*/
+.avilableplans-image {
+  height: 220px;
+ 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* padding: 10px; */
+  overflow: hidden;
+}
+
+.avilableplans-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: .4s;
+}
+
+.avilableplans-card:hover .avilableplans-image img {
+  transform: scale(1.05);
+}
+
+/*==============================
+ CONTENT
+==============================*/
+
+.avilableplans-content {
+  padding: 16px 18px 18px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 12px;
+}
+
+.avilableplans-course-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #111827;
+  line-height: 1.4;
+ 
+  margin: 0;
+}
+
+/*==============================
+ AUTHOR
+==============================*/
+
+.avilableplans-author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.avilableplans-author-img {
+  width: 38px;
+  height: 38px;
+ 
+  object-fit: cover;
+}
+
+.avilableplans-author-name {
+  font-size: 15px;
+  font-weight: 500;
+  color: #6B7280;
+}
+
+/*==============================
+ DETAILS
+==============================*/
+
+.avilableplans-details {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px 12px;
+  padding: 14px 0;
+  border-top: 1px solid #eee;
+  border-bottom: 1px solid #eee;
+  margin-bottom: 0;
+}
+
+.avilableplans-detail {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: #6B7280;
+  font-weight: 500;
+  
+  line-height: 1.4;
+}
+
+.avilableplans-detail--full {
+  grid-column: 1 / -1;
+}
+
+.avilableplans-icon {
+  color: #8DC63F;
+   width: 16px;
+  height: 16px;
+  stroke-width: 2;
+  flex-shrink: 0;
+}
+.secondavilableplans-icon{
+   color: #8DC63F;
+}
+
+/*==============================
+ FOOTER
+==============================*/
+
+.avilableplans-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin-top: auto;
+  padding-top: 8px;
+}
+
+.avilableplans-price {
+  font-size: 14px;
+  font-weight: 800;
+  color: #111827;
+}
+
+.avilableplans-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #8DC63F;
+  transition: .3s;
+  padding: 12px 16px;
+  width: 100%;
+  border-radius: 12px;
+  background: #F7FCEB;
+  border: 1px solid #E6F0CA;
+}
+
+.avilableplans-btn svg {
+  transition: .3s;
+}
+
+.avilableplans-btn:hover {
+  color: #16A34A;
+}
+
+.avilableplans-btn:hover svg {
+  transform: translateX(6px);
+}
+
+/*==============================
+ VIEW ALL BUTTON
+==============================*/
+
+.avilableplans-viewall {
+  text-align: center;
+  margin-top: 70px;
+}
+
+.avilableplans-view-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 38px;
+
+  border-radius: 60px;
+  font-size: 17px;
+  font-weight: 700;
+  transition: .4s;
+  color: #111827;
+  background: #8DC63F;
+}
+
+.avilableplans-view-btn:hover {
+  background: #8DC63F;
+  color: #fff;
+}
+
+.avilableplans-view-btn svg {
+  transition: .4s;
+}
+
+.avilableplans-view-btn:hover svg {
+  transform: translateX(8px);
+}
+
+/*==========================================
+ LARGE DESKTOP
+==========================================*/
+
+@media (max-width:1440px) {
+
+  .avilableplans-container {
+    max-width: 1170px;
+  }
+
+  .avilableplans-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 28px;
+  }
+
+}
+
+/*==========================================
+ LAPTOP
+==========================================*/
+
+@media (max-width:1200px) {
+
+  .avilableplans {
+    padding: 90px 20px;
+  }
+
+  .avilableplans-container {
+    max-width: 1100px;
+  }
+
+  .avilableplans-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+
+  .avilableplans-title {
+    font-size: 42px;
+  }
+
+  .avilableplans-course-title {
+    font-size: 20px;
+  }
+
+  .avilableplans-price {
+    font-size: 28px;
+  }
+
+  .avilableplans-image {
+    height: 200px;
+  }
+}
+
+
+/*==========================================
+ SMALL LAPTOP
+==========================================*/
+
+@media (max-width:992px) {
+  .avilableplans-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+
+  .avilableplans-title {
+    font-size: 38px;
+  }
+
+  .avilableplans-description {
+    font-size: 17px;
+    max-width: 650px;
+  }
+
+  .avilableplans-image {
+    height: 190px;
+    padding: 25px;
+  }
+
+  .avilableplans-course-title {
+    font-size: 20px;
+  }
+
+  .avilableplans-details {
+    gap: 12px 14px;
+  }
+
+  .avilableplans-footer {
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  .avilableplans-btn {
+    font-size: 15px;
+  }
+}
+
+/*==========================================
+ TABLET
+==========================================*/
+
+@media (max-width:768px) {
+  .avilableplans {
+    padding: 60px 18px;
+  }
+
+  .avilableplans-header {
+    margin-bottom: 55px;
+  }
+
+  .avilableplans-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+  }
+
+  .avilableplans-title {
+    font-size: 32px;
+  }
+
+  .avilableplans-description {
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  .avilableplans-card {
+    padding: 18px;
+  }
+
+  .avilableplans-image {
+    height: 180px;
+    padding: 0px;
+  }
+
+  .avilableplans-course-title {
+    font-size: 19px;
+
+  }
+
+  .avilableplans-author-img {
+    width: 34px;
+    height: 34px;
+  }
+
+  .avilableplans-author-name {
+    font-size: 14px;
+  }
+
+  .avilableplans-detail {
+    font-size: 13px;
+  }
+
+  .avilableplans-price {
+    font-size: 26px;
+  }
+
+  .avilableplans-btn {
+    font-size: 15px;
+  }
+
+  .avilableplans-view-btn {
+    padding: 15px 34px;
+    font-size: 16px;
+  }
+
+}
+
+
+/*==========================================
+ MOBILE
+==========================================*/
+
+@media (max-width:576px) {
+
+  .avilableplans {
+    padding: 25px 16px;
+  }
+
+  .avilableplans-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .avilableplans-header {
+    margin-bottom: 45px;
+  }
+
+  .avilableplans-subtitle {
+    font-size: 12px;
+    padding: 7px 16px;
+  }
+
+  .avilableplans-title {
+    font-size: 30px;
+  }
+
+  .avilableplans-description {
+    font-size: 15px;
+    margin-top: 18px;
+  }
+
+  .avilableplans-card {
+    padding: 18px;
+    border-radius: 20px;
+  }
+
+  .avilableplans-badge {
+    top: 22px;
+    left: 22px;
+    font-size: 11px;
+    padding: 6px 14px;
+  }
+
+  .avilableplans-image {
+    height: 190px;
+  }
+
+  .avilableplans-course-title {
+    font-size: 20px;
+
+  }
+
+  .avilableplans-author {
+    margin-bottom: 18px;
+  }
+
+  .avilableplans-details {
+    padding: 12px 0;
+    gap: 10px;
+   
+  }
+
+  .avilableplans-detail--full {
+    grid-column: auto;
+  }
+
+  .avilableplans-detail {
+    font-size: 13px;
+  }
+
+  .avilableplans-footer {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .avilableplans-price {
+    font-size: 28px;
+  }
+
+  .avilableplans-btn {
+    width: 100%;
+    justify-content: center;
+    padding: 14px;
+    border-radius: 12px;
+    background: #8dc63f;
+    color: #fff;
+  }
+
+  .avilableplans-btn:hover {
+    background: #16A34A;
+    color: #fff;
+  }
+
+  .avilableplans-viewall {
+    margin-top: 55px;
+  }
+
+  .avilableplans-view-btn {
+    width: 100%;
+    justify-content: center;
+    padding: 16px;
+    font-size: 16px;
+  }
+    .secondavilableplans-icon{
+   display: none;
+}
+
+}
+
+
+/*==========================================
+ SMALL MOBILE
+==========================================*/
+
+@media (max-width:380px) {
+
+  .avilableplans-title {
+    font-size: 26px;
+  }
+
+  .avilableplans-description {
+    font-size: 14px;
+  }
+
+  .avilableplans-image {
+    height: 170px;
+  }
+
+  .avilableplans-course-title {
+    font-size: 18px;
+  }
+
+  .avilableplans-price {
+    font-size: 24px;
+  }
+
+  .avilableplans-btn {
+    font-size: 14px;
+  }
+
+  .avilableplans-view-btn {
+    font-size: 15px;
+  }
+}
+
+@media (max-width:320px) {
+   .avilableplans-details{
+    grid-template-columns: 1fr 1fr;
+  }
+  
+}

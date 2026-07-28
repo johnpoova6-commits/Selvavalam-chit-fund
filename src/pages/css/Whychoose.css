@@ -1,0 +1,282 @@
+.whychooseus-section {
+  width: 100%;
+  padding: 60px 0;
+  background: #ffffff;
+}
+
+.whychooseus-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 24px;
+}
+
+
+.whychooseus-header {
+  margin-bottom: 70px;
+}
+
+.whychooseus-title {
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #16325c;
+  margin-bottom: 20px;
+}
+
+.spanchooseus {
+  color: #8DC63F;
+}
+
+.whychooseus-subtitle {
+  max-width: 640px;
+  font-size: 16px;
+  line-height: 1.8;
+  color: #5f6f81;
+}
+
+
+
+.whychooseus-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 48px;
+}
+
+.whychooseus-card {
+  position: relative;
+  transition: all .35s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  height: 100%;
+}
+
+.whychooseus-card:hover {
+  transform: translateY(-8px);
+}
+
+.whychooseus-card:hover .whychooseus-iconbox {
+  transform: scale(1.08);
+  box-shadow: 0 18px 35px rgba(0, 0, 0, .08);
+}
+
+.whychooseus-iconbox {
+  width: 64px;
+  height: 64px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all .35s ease;
+}
+
+.whychooseus-cardtitle {
+  margin-top: 28px;
+  margin-bottom: 18px;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #171717;
+}
+
+.whychooseus-cardtext {
+
+  line-height: 1.4;
+  color: #4B5563;
+  font-size: 16px;
+  font-weight: 400;
+  margin-bottom: 28px;
+  text-align: justify;
+}
+
+.whychooseus-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+  color: #171717;
+  transition: .3s;
+  margin-top: auto;
+}
+
+.whychooseus-link svg {
+  transition: .3s;
+}
+
+.whychooseus-card:hover .whychooseus-link svg {
+  transform: translateX(6px);
+}
+
+.whychooseus-link:hover {
+  color: #0d8bff;
+}
+
+
+
+@media (max-width: 1199px) {
+
+  .whychooseus-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 50px;
+  }
+
+}
+
+
+
+@media (max-width: 991px) {
+
+  .whychooseus-section {
+    padding: 80px 0;
+  }
+
+  .whychooseus-container {
+    padding: 0 20px;
+  }
+
+  .whychooseus-header {
+    text-align: center;
+    margin-bottom: 55px;
+  }
+
+  .whychooseus-title {
+    font-size: 40px;
+  }
+
+  .whychooseus-subtitle {
+    max-width: 100%;
+    margin: auto;
+    font-size: 17px;
+  }
+
+  .whychooseus-cardtitle {
+    font-size: 24px;
+  }
+
+  .whychooseus-cardtext {
+    font-size: 16px;
+  }
+
+}
+
+
+
+@media (max-width: 767px) {
+
+  .whychooseus-section {
+    padding: 60px 0;
+  }
+
+  .whychooseus-grid {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .whychooseus-header {
+    text-align: center;
+    margin-bottom: 50px;
+  }
+
+  .whychooseus-title {
+    font-size: 34px;
+  }
+
+  .whychooseus-subtitle {
+    font-size: 16px;
+  }
+
+  .whychooseus-card {
+    text-align: center;
+    margin-top: 0px;
+    align-items: center;
+  }
+
+  .whychooseus-iconbox {
+    margin: auto;
+  }
+
+  .whychooseus-cardtitle {
+    margin-top: 22px;
+    font-size: 24px;
+  }
+
+  .whychooseus-cardtext {
+    margin-bottom: 10px;
+    font-size: 16px;
+  }
+
+  .whychooseus-link {
+    justify-content: center;
+  }
+
+}
+
+
+
+@media (max-width: 480px) {
+
+  .whychooseus-section {
+    padding: 36px 0;
+  }
+
+  .whychooseus-container {
+    padding: 0 18px;
+  }
+
+  .whychooseus-title {
+    font-size: 30px;
+  }
+
+  .whychooseus-subtitle {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .whychooseus-iconbox {
+    width: 60px;
+    height: 60px;
+  }
+
+  .whychooseus-cardtitle {
+    font-size: 22px;
+  }
+
+  .whychooseus-cardtext {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .whychooseus-link {
+    font-size: 15px;
+    margin-bottom: 0px;
+  }
+}
+
+
+
+@media (max-width: 360px) {
+
+  .whychooseus-container {
+    padding: 0 15px;
+  }
+
+  .whychooseus-title {
+    font-size: 28px;
+  }
+
+  .whychooseus-subtitle {
+    font-size: 14px;
+  }
+
+  .whychooseus-cardtitle {
+    font-size: 20px;
+  }
+
+  .whychooseus-cardtext {
+    font-size: 14px;
+    margin-bottom: 8px;
+  }
+}

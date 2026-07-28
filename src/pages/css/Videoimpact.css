@@ -1,0 +1,493 @@
+.videoimpact-section {
+  position: relative;
+  overflow: hidden;
+  padding: 50px 20px;
+  background: linear-gradient(
+    180deg,
+    #fdfefe 0%,
+    #f7fbff 45%,
+    #f9fcfb 100%
+  );
+}
+
+.videoimpact-container {
+  max-width: 1170px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 52% 48%;
+  align-items: center;
+  gap: 30px;
+  position: relative;
+  z-index: 2;
+}
+
+/*=========================================
+Background Decoration
+=========================================*/
+
+.videoimpact-bg-circle {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.videoimpact-bg-circle.one {
+  width: 450px;
+  height: 450px;
+  left: -180px;
+  top: -160px;
+  background: rgba(37, 99, 235, 0.04);
+}
+
+.videoimpact-bg-circle.two {
+  width: 300px;
+  height: 300px;
+  right: -100px;
+  bottom: -80px;
+  background: rgba(16, 185, 129, 0.05);
+}
+
+.videoimpact-bg-line {
+  position: absolute;
+  left: -80px;
+  top: 20px;
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  border: 2px solid rgba(59, 130, 246, 0.08);
+}
+
+/*=========================================
+LEFT
+=========================================*/
+
+.videoimpact-left {
+  position: relative;
+}
+
+.videoimpact-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 18px;
+  border-radius: 100px;
+  background: rgba(37, 99, 235, 0.08);
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+.videoimpact-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #2563eb;
+}
+
+.videoimpact-heading {
+  font-size: 40px;
+  line-height: 1.10;
+  color: #0f172a;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.videoimpact-heading span {
+  color: #2563eb;
+}
+
+.videoimpact-description {
+
+  max-width: 560px;
+  color: #64748b;
+  line-height: 1.4;
+  font-size: 17px;
+}
+
+/*=========================================
+GRID
+=========================================*/
+
+.videoimpact-grid {
+  margin-top: 45px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+/*=========================================
+CARD
+=========================================*/
+
+.videoimpact-card {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  min-height: 140px;
+  padding: 20px;
+  border-radius: 24px;
+  border: 1px solid rgba(255,255,255,.7);
+  box-shadow: 0 12px 40px rgba(15,23,42,.06);
+  transition: .35s;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.videoimpact-card::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(
+  135deg,
+  rgba(255,255,255,.4),
+  transparent);
+  opacity:0;
+  transition:.35s;
+}
+
+.videoimpact-card:hover{
+  transform:translateY(-8px);
+  box-shadow:0 25px 60px rgba(0,0,0,.12);
+}
+
+.videoimpact-card:hover::before{
+  opacity:1;
+}
+
+/*=========================================
+Background Colors
+=========================================*/
+
+.videoimpact-green{
+  background:#EAFBF4;
+}
+
+.videoimpact-blue{
+  background:#EDF5FF;
+}
+
+.videoimpact-yellow{
+  background:#FFF8E7;
+}
+
+.videoimpact-purple{
+  background:#F7EEFF;
+}
+
+/*=========================================
+Icon
+=========================================*/
+
+.videoimpact-icon{
+  width:72px;
+  height:72px;
+  border-radius:50%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-shrink:0;
+}
+
+.videoimpact-green-icon{
+  background:#D6F5E7;
+  color:#059669;
+}
+
+.videoimpact-blue-icon{
+  background:#DCEEFF;
+  color:#2563EB;
+}
+
+.videoimpact-yellow-icon{
+  background:#FFF0C8;
+  color:#F59E0B;
+}
+
+.videoimpact-purple-icon{
+  background:#EFE2FF;
+  color:#7C3AED;
+}
+
+/*=========================================
+Card Content
+=========================================*/
+
+.videoimpact-card-content{
+  flex:1;
+}
+
+.videoimpact-card-content h3{
+  font-size:20px;
+  font-weight:800;
+  margin-bottom:10px;
+}
+
+.videoimpact-green h3{
+  color:#059669;
+}
+
+.videoimpact-blue h3{
+  color:#2563EB;
+}
+
+.videoimpact-yellow h3{
+  color:#F59E0B;
+}
+
+.videoimpact-purple h3{
+  color:#7C3AED;
+}
+
+.videoimpact-card-content h4{
+  font-size:18px;
+  color:#0f172a;
+   margin-bottom: 8px;
+  font-weight:700;
+}
+
+.videoimpact-card-content p{
+  font-size:14px;
+  line-height:1.4;
+  color:#64748b;
+}
+
+/*=========================================
+RIGHT IMAGE
+=========================================*/
+
+.videoimpact-right{
+  position:relative;
+}
+
+.videoimpact-image-wrapper{
+  position:relative;
+  overflow:hidden;
+  border-radius:48px;
+  box-shadow:
+  0 25px 60px rgba(15,23,42,.15);
+  width: 96%;
+  
+}
+
+.videoimpact-image{
+  width:100%;
+  height:500px;
+  display:block;
+  object-fit:cover;
+ 
+}
+
+/*=========================================
+Floating Badge
+=========================================*/
+
+.videoimpact-floating{
+  position:absolute;
+  left:30px;
+  bottom:90px;
+  display:flex;
+  align-items:center;
+  gap:15px;
+  background:#fff;
+  padding:18px 22px;
+  border-radius:18px;
+  box-shadow:
+  0 15px 35px rgba(0,0,0,.15);
+}
+
+.videoimpact-floating-icon{
+  width:48px;
+  height:48px;
+  border-radius:50%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#EAFBF4;
+  color:#10B981;
+}
+
+.videoimpact-floating h5{
+  font-size:18px;
+  color:#0F172A;
+  margin-bottom:3px;
+}
+
+.videoimpact-floating span{
+  font-size:14px;
+  color:#64748b;
+}
+
+/*=========================================
+Wave
+=========================================*/
+
+.videoimpact-wave{
+  position:absolute;
+  left:0;
+  bottom:-2px;
+  width:100%;
+  height:90px;
+}
+
+/*=========================================
+TABLET
+=========================================*/
+
+@media(max-width:1100px){
+
+.videoimpact-container{
+grid-template-columns:1fr;
+gap:60px;
+}
+
+.videoimpact-right{
+order:2;
+}
+
+.videoimpact-left{
+order:1;
+}
+
+.videoimpact-heading{
+font-size:40px;
+}
+
+.videoimpact-image{
+height:520px;
+}
+
+}
+
+/*=========================================
+TABLET SMALL
+=========================================*/
+
+@media(max-width:768px){
+
+.videoimpact-section{
+padding:60px 20px;
+}
+
+.videoimpact-heading{
+font-size:34px;
+}
+
+.videoimpact-description{
+font-size:16px;
+}
+
+.videoimpact-grid{
+grid-template-columns:1fr;
+gap:20px;
+}
+
+.videoimpact-card{
+padding:22px;
+min-height:auto;
+}
+
+.videoimpact-card-content h3{
+font-size:30px;
+}
+
+.videoimpact-card-content h4{
+font-size:20px;
+}
+
+.videoimpact-image{
+height:420px;
+}
+
+.videoimpact-image-wrapper{
+border-radius:30px;
+}
+
+.videoimpact-floating{
+left:20px;
+right:20px;
+bottom:70px;
+padding:16px;
+}
+
+}
+
+/*=========================================
+MOBILE
+=========================================*/
+
+@media(max-width:576px){
+
+.videoimpact-section{
+padding:50px 15px;
+}
+
+.videoimpact-heading{
+font-size:30px;
+}
+
+.videoimpact-description{
+font-size:15px;
+line-height:1.4;
+text-align: justify;
+}
+
+.videoimpact-card{
+flex-direction:column;
+text-align:center;
+align-items:center;
+padding:24px 20px;
+}
+
+.videoimpact-card-content h3{
+font-size:28px;
+}
+
+.videoimpact-card-content h4{
+font-size:18px;
+}
+
+.videoimpact-card-content p{
+font-size:14px;
+}
+
+.videoimpact-icon{
+width:64px;
+height:64px;
+}
+
+.videoimpact-image{
+height:340px;
+}
+
+.videoimpact-floating{
+position:relative;
+left:auto;
+right:auto;
+bottom:auto;
+margin:20px;
+}
+
+.videoimpact-wave{
+height:60px;
+}
+
+.videoimpact-image-wrapper{
+border-radius:24px;
+}
+
+}
+@media (max-width:380px){
+.videoimpact-heading{
+font-size:24px;
+}
+
+}
+@media (max-width:320px){
+.videoimpact-heading{
+font-size:20px;
+}
+
+}
